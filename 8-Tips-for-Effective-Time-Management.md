@@ -1,3 +1,6 @@
+Source: https://quickbooks.intuit.com/r/employees/8-tips-for-effective-time-management/
+Author: Lee Polevoi
+
 Time is precious, particularly when it comes to running a small business. Yet there are never more than 24 hours in a day. Some entrepreneurs respond to this fact of life with focus and purpose. Others freak out.
 
 Are you in the latter group? You don’t have to be. With the right approach, you can work efficiently, productively, and relatively stress-free.
