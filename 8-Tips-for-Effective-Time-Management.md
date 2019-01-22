@@ -17,7 +17,7 @@ Looking at what goes into making up your day, where do your activities fit into 
 *   **Important and urgent** — Tasks that _must _be done. Do them right away.
 *   **Important but not urgent** — Tasks that _appear _important, but upon closer examination aren’t. Decide when to do them.
 *   **Urgent but not important** — Tasks that make the most “noise,” but when accomplished, have little or no lasting value. Delegate these if possible.
-*   **Not urgent and not important **— Low-priority stuff that offer the illusion of “being busy.” Do them later.
+*   **Not urgent and not important** — Low-priority stuff that offer the illusion of “being busy.” Do them later.
 
 Write down your three or four “important and urgent” tasks that must be addressed today. As you complete each one, check it off your list. This will provide you with a sense of accomplishment and can motivate you to tackle less essential items.
 
