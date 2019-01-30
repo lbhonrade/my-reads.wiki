@@ -38,3 +38,14 @@ There is an OS X port:
 https://github.com/Castaglia/MacOSX-authbind
 
 It may still be limited to IPv4 traffic, though, you may have to do some additional investigation to find if it meets your needs.
+
+# PFCTL
+To forward all port 80 traffic to port 8080, you can enter the following from the Terminal command line.
+```
+echo "
+rdr pass inet proto tcp from any to any port 80 -> 127.0.0.1 port 8080
+" | sudo pfctl -ef -
+```
+
+Taken from https://salferrarello.com/mac-pfctl-port-forwarding/
+and from the mentioned article, to remove it, `sudo pfctl -F all -f /etc/pf.conf`, and to display your current port forwarding rules, `sudo pfctl -s nat`
